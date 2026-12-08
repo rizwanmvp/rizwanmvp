@@ -57,6 +57,6 @@ I come from **data analytics**, so every automation I build is measurable: what 
 Have a task your team repeats every day? Let's automate it.
 
 <p align="left">
-  <a href="https://linkedin.com/in/rizwan-shoukat3324" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/rizwanmvp/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://github.com/rizwanmvp/ai-automation-portfolio" target="_blank"><img src="https://img.shields.io/badge/Portfolio-10%20Automations-CEF280?style=for-the-badge&logo=github&logoColor=0E2F59&labelColor=0E2F59" alt="Portfolio"/></a>
 </p>

@@ -6,6 +6,8 @@
 <p align="center">
   <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"/>
   <img src="https://img.shields.io/badge/AI%20Agents-0E2F59?style=for-the-badge&logo=robotframework&logoColor=CEF280" alt="AI Agents"/>
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude"/>
+  <img src="https://img.shields.io/badge/Claude%20Code-191919?style=for-the-badge&logo=claude&logoColor=D97757" alt="Claude Code"/>
   <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini"/>
   <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI"/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
@@ -17,7 +19,7 @@
 
 ### 🚀 What I do
 
-I help businesses in the **USA, Europe and the Gulf** stop doing repetitive work by hand.
+I help businesses stop doing repetitive work by hand.
 
 - 🤖 **AI agents:** support agents that answer from your own FAQ and hand angry customers to a human.
 - ⚙️ **Workflow automation (n8n):** email triage, invoice extraction, lead follow-up and order checks.
@@ -48,7 +50,7 @@ I come from **data analytics**, so every automation I build is measurable: what 
 
 ### 💬 Ask me about
 
-**n8n · AI agents · Gemini / OpenAI / Claude · Google Workspace & Slack automations · Python · SQL · Power BI**
+**n8n · AI agents · Claude & Claude Code · Gemini / OpenAI · Google Workspace & Slack automations · Python · SQL · Power BI**
 
 ### 🤝 Let's work together
 

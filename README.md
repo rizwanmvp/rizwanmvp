@@ -1,46 +1,60 @@
-![banner](https://github.com/rizwanshoukat3324/Rizwanshoukat3324/blob/1071215828007627cca7640319a5672243f18671/Banner.png)
+![Rizwan Shoukat | AI agents, workflow automation, data dashboards](banner_github.png)
+
 <h1 align="center">Hi 👋, I'm Rizwan Shoukat</h1>
-<h3 align="center">A passionate Data Analyst from Pakistan</h3>
-<img align="right"alt="coding"width="400"src="https://raw.githubusercontent.com/punitkmryh/punitkmryh/master/Developer.gif">
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=rizwanshoukat&label=Profile%20views&color=0e75b6&style=flat" alt="rizwanshoukat" /> </p>
+<h3 align="center">I build AI agents and workflow automations that save businesses hours every week.</h3>
 
-- 🌱 I’m currently learning **Data Analyst and Power Bi**
-
-- 👨‍💻 All of my projects are available at [https://linktr.ee/rizwanshoukat](https://linktr.ee/rizwanshoukat)
-
-- 📝 I regularly write articles on [https://trendsminder.beehiiv.com/](https://trendsminder.beehiiv.com/)
-
-- 💬 Ask me about **Python, NumPy, Pandas,SQL, Matplotlib, Power Bi**
-
-- 📫 How to reach me **rizwanshoukat3324@gmail.com**
-
-- ⚡ Fun fact **"I have a profound passion for the strategic and intellectually stimulating game of chess."**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/rizwans60110920" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="rizwans60110920" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/rizwan-shoukat3324" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="rizwan-shoukat3324" height="30" width="40" /></a>
-<a href="https://fb.com/rizwan-shoukat3324" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="rizwan-shoukat3324" height="30" width="40" /></a>
-<a href="https://linktr.ee/rizwanshoukat" target="_blank">
-    <img src="https://img.icons8.com/ios-filled/50/000000/linktree.png" alt="rizwan-shoukat3324" height="30" width="40" />
-</a>
-
+<p align="center">
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"/>
+  <img src="https://img.shields.io/badge/AI%20Agents-0E2F59?style=for-the-badge&logo=robotframework&logoColor=CEF280" alt="AI Agents"/>
+  <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini"/>
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"/>
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img  src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+---
 
-<div>
-  <h3 align="left">Support:</h3>
-  <div style="display: flex; align-items: center;">
-    <a href="https://www.buymeacoffee.com/rizwanshoukat3324">
-      <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="buymeacoffee.com/rizwanshoukat3324" />
-    </a>
-    <img src="https://github-readme-stats.vercel.app/api/top-langs?username=rizwanshoukat3324&show_icons=true&locale=en&layout=compact" alt="GitHub Readme Stats" />
-  </div>
-</div>
+### 🚀 What I do
 
+I help businesses in the **USA, Europe and the Gulf** stop doing repetitive work by hand.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=rizwanshoukat3324&show_icons=true&locale=en" alt="rizwanshoukat3324" /></p>
+- 🤖 **AI agents:** support agents that answer from your own FAQ and hand angry customers to a human.
+- ⚙️ **Workflow automation (n8n):** email triage, invoice extraction, lead follow-up and order checks.
+- 📊 **Data dashboards:** Power BI and SQL reports that show the numbers that matter.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=rizwanshoukat3324&" alt="rizwanshoukat3324" /></p>
+I come from **data analytics**, so every automation I build is measurable: what it saves, what it catches and what it costs.
+
+---
+
+### 🧰 Featured: [AI Automation Portfolio](https://github.com/rizwanmvp/ai-automation-portfolio)
+
+10 real-world automations: n8n workflows and Python tools, powered by AI.
+
+| Automation | What it replaces |
+|---|---|
+| 🤖 AI Customer Support Agent | Answering the same questions 24/7 |
+| 📧 AI Email Triage & Auto-Draft Replies | Reading, sorting and answering routine email |
+| 🧾 Invoice & Receipt Extractor → Google Sheets | Retyping PDF invoices, catching maths/VAT errors |
+| 🎯 AI Lead Qualifier & Instant Follow-up | Slow, manual lead triage |
+| 🛒 E-commerce Order Risk Check | Manually reviewing risky / COD orders |
+| 📝 Meeting Transcript → Summary & Tasks | Writing notes and chasing action items |
+| 📚 Bank Statement → Double-Entry Ledger | Categorising bank lines by hand |
+| 👔 AI CV Screener | Reading 100 CVs for one job |
+
+👉 [See all 10 with setup guides](https://github.com/rizwanmvp/ai-automation-portfolio)
+
+---
+
+### 💬 Ask me about
+
+**n8n · AI agents · Gemini / OpenAI / Claude · Google Workspace & Slack automations · Python · SQL · Power BI**
+
+### 🤝 Let's work together
+
+Have a task your team repeats every day? Let's automate it.
+
+<p align="left">
+  <a href="https://linkedin.com/in/rizwan-shoukat3324" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://github.com/rizwanmvp/ai-automation-portfolio" target="_blank"><img src="https://img.shields.io/badge/Portfolio-10%20Automations-CEF280?style=for-the-badge&logo=github&logoColor=0E2F59&labelColor=0E2F59" alt="Portfolio"/></a>
+</p>

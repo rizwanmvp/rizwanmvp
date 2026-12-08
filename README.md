@@ -1,6 +1,6 @@
 ![Rizwan Shoukat | AI agents, workflow automation, data dashboards](banner_github.png)
 
-<h1 align="center">Hi 👋, I'm Rizwan Shoukat</h1>
+<h1 align="center">Hi, I'm Rizwan Shoukat</h1>
 <h3 align="center">I build AI agents and workflow automations that save businesses hours every week.</h3>
 
 <p align="center">
@@ -17,42 +17,42 @@
 
 ---
 
-### 🚀 What I do
+### What I do
 
 I help businesses stop doing repetitive work by hand.
 
-- 🤖 **AI agents:** support agents that answer from your own FAQ and hand angry customers to a human.
-- ⚙️ **Workflow automation (n8n):** email triage, invoice extraction, lead follow-up and order checks.
-- 📊 **Data dashboards:** Power BI and SQL reports that show the numbers that matter.
+- **AI agents:** support agents that answer from your own FAQ and hand angry customers to a human.
+- **Workflow automation (n8n):** email triage, invoice extraction, lead follow-up and order checks.
+- **Data dashboards:** Power BI and SQL reports that show the numbers that matter.
 
 I come from **data analytics**, so every automation I build is measurable: what it saves, what it catches and what it costs.
 
 ---
 
-### 🧰 Featured: [AI Automation Portfolio](https://github.com/rizwanmvp/ai-automation-portfolio)
+### Featured: [AI Automation Portfolio](https://github.com/rizwanmvp/ai-automation-portfolio)
 
 10 real-world automations: n8n workflows and Python tools, powered by AI.
 
 | Automation | What it replaces |
 |---|---|
-| 🤖 AI Customer Support Agent | Answering the same questions 24/7 |
-| 📧 AI Email Triage & Auto-Draft Replies | Reading, sorting and answering routine email |
-| 🧾 Invoice & Receipt Extractor → Google Sheets | Retyping PDF invoices, catching maths/VAT errors |
-| 🎯 AI Lead Qualifier & Instant Follow-up | Slow, manual lead triage |
-| 🛒 E-commerce Order Risk Check | Manually reviewing risky / COD orders |
-| 📝 Meeting Transcript → Summary & Tasks | Writing notes and chasing action items |
-| 📚 Bank Statement → Double-Entry Ledger | Categorising bank lines by hand |
-| 👔 AI CV Screener | Reading 100 CVs for one job |
+| AI Customer Support Agent | Answering the same questions 24/7 |
+| AI Email Triage & Auto-Draft Replies | Reading, sorting and answering routine email |
+| Invoice & Receipt Extractor → Google Sheets | Retyping PDF invoices, catching maths/VAT errors |
+| AI Lead Qualifier & Instant Follow-up | Slow, manual lead triage |
+| E-commerce Order Risk Check | Manually reviewing risky / COD orders |
+| Meeting Transcript → Summary & Tasks | Writing notes and chasing action items |
+| Bank Statement → Double-Entry Ledger | Categorising bank lines by hand |
+| AI CV Screener | Reading 100 CVs for one job |
 
-👉 [See all 10 with setup guides](https://github.com/rizwanmvp/ai-automation-portfolio)
+[See all 10 with setup guides](https://github.com/rizwanmvp/ai-automation-portfolio)
 
 ---
 
-### 💬 Ask me about
+### Ask me about
 
 **n8n · AI agents · Claude & Claude Code · Gemini / OpenAI · Google Workspace & Slack automations · Python · SQL · Power BI**
 
-### 🤝 Let's work together
+### Let's work together
 
 Have a task your team repeats every day? Let's automate it.
 
